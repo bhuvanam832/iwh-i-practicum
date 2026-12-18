@@ -4,7 +4,7 @@ This repository is for the Integrating With HubSpot I: Foundations course. This 
 
 To read the full directions, please go to the [practicum instructions](https://app.hubspot.com/academy/l/tracks/1092124/1093824/5493?language=en).
 
-**Put your HubSpot developer test account custom objects URL link here:** https://app.hubspot.com/contacts/<test-account-id>/objects/<custom-object-id>/views/all/list
+**Put your HubSpot developer test account custom objects URL link here:** https://app.hubspot.com/contacts/248432060/objects/2-273780024/views/all/list
 
 ## About this app
 This Node/Express app uses a **Pets** custom object (properties: Name, Species, Age), associated with contacts.
