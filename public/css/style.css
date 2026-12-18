@@ -56,3 +56,30 @@ input[type="submit"] {
     padding: .375rem 1rem;
     margin-top: 10px;
 }
+/* Homepage table */
+.button {
+    display: inline-block;
+    margin: 0 1rem 1rem;
+    padding: .5rem 1rem;
+    color: #fff;
+    background: #ff7a59;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.cobj-table {
+    width: calc(100% - 2rem);
+    margin: 0 1rem;
+    border-collapse: collapse;
+}
+
+.cobj-table th,
+.cobj-table td {
+    padding: .6rem;
+    text-align: left;
+    border: solid 1px lightgrey;
+}
+
+.cobj-table th {
+    background: #f5f8fa;
+}
