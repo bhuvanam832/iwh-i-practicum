@@ -4,7 +4,20 @@ This repository is for the Integrating With HubSpot I: Foundations course. This 
 
 To read the full directions, please go to the [practicum instructions](https://app.hubspot.com/academy/l/tracks/1092124/1093824/5493?language=en).
 
-**Put your HubSpot developer test account custom objects URL link here:** https://app.hubspot.com/contacts/l/objects/${custom-obj-number}/views/all/list
+**Put your HubSpot developer test account custom objects URL link here:** https://app.hubspot.com/contacts/<test-account-id>/objects/<custom-object-id>/views/all/list
+
+## About this app
+This Node/Express app uses a **Pets** custom object (properties: Name, Species, Age), associated with contacts.
+
+- `GET /` lists all Pets records in a table (homepage.pug)
+- `GET /update-cobj` shows a form to add a pet (updates.pug)
+- `POST /update-cobj` creates the record in HubSpot, then redirects to the homepage
+
+### Run it locally
+1. `npm install`
+2. Copy `.env.example` to `.env` and set `PRIVATE_APP_ACCESS` (your private app token) and `CUSTOM_OBJECT_TYPE` (the custom object's objectTypeId). `.env` is gitignored.
+3. Optional: `npm run setup` creates the Pets custom object, three sample records and their contact associations in a fresh test account.
+4. `npm start` and open http://localhost:3000
 
 ___
 ## Tips:
